@@ -41,14 +41,14 @@ Inyección de dependencias registrada en `Program.cs` con `AddScoped`.
 1. Crea el usuario y la base de datos (con el usuario `postgres`):
 
 ```sql
-CREATE USER ecommerce_app WITH PASSWORD 'EcommerceApp2026';
+CREATE USER ecommerce_app WITH PASSWORD '1234';
 CREATE DATABASE ecommerce_db OWNER ecommerce_app;
 ```
 
 2. La cadena de conexión está en `appsettings.json`:
 
 ```
-Host=localhost;Port=5432;Database=ecommerce_db;Username=ecommerce_app;Password=EcommerceApp2026
+Host=localhost;Port=5432;Database=ecommerce_db;Username=ecommerce_app;Password=1234
 ```
 
 > Si usas otro usuario/contraseña de PostgreSQL, solo edita `ConnectionStrings:ConexionEcommerce`.
